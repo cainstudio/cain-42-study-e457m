@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e457m-scope-certified-repair-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e457m-scope-certified-repair-2026-11-28/",
+   "decision_id": "fd_cfc6b35a032342e09fb28aa9",
+   "ip_flagged": 0,
+   "merkle_root": "45b1c1c09c5453e6e7ed84359f698aa74cbf46b523ef0079e5c6155449b39d2b",
+   "seal_label": "OMEGA-000000765",
+   "seal_number": 765,
+   "sealed_at": "2026-11-28T13:29:14Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e457m_offline.py: exit 0 \u00b7 E457-M VERIFIED 422/422 checks; AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  }
+ }
+}
